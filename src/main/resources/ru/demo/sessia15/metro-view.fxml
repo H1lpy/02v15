@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.ToolBar?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.FlowPane?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ru.demo.sessia15.MetroController">
+    <children>
+        <BorderPane AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+            <top>
+                <FlowPane BorderPane.alignment="CENTER">
+                    <children>
+                        <TextField fx:id="searchByNameField" prefHeight="25.0" prefWidth="256.0" promptText="Поиск по названию">
+                            <FlowPane.margin>
+                                <Insets left="10.0" />
+                            </FlowPane.margin>
+                        </TextField>
+                        <TextField fx:id="filterByCodeField" prefHeight="25.0" prefWidth="155.0" promptText="Фильтр по коду линии">
+                            <FlowPane.margin>
+                                <Insets left="10.0" />
+                            </FlowPane.margin>
+                        </TextField>
+                        <ComboBox fx:id="sortComboBox" prefHeight="25.0" prefWidth="297.0" promptText="сортировать по протяженности линии" />
+                    </children>
+                </FlowPane>
+            </top>
+            <center>
+                <TableView fx:id="tableView" prefHeight="200.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+                    <columns>
+                        <TableColumn fx:id="numberpp" prefWidth="138.0" text="Номер п/п" />
+                        <TableColumn fx:id="lineCode" prefWidth="138.0" text="Код линии метро" />
+                        <TableColumn fx:id="lineName" prefWidth="185.0" text="Название" />
+                        <TableColumn fx:id="stationsCount" prefWidth="150.0" text="Количество станций" />
+                        <TableColumn fx:id="length" prefWidth="150.0" text="Протяженность линии" />
+                    </columns>
+                </TableView>
+            </center>
+            <bottom>
+                <ToolBar prefHeight="40.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+                    <items>
+                        <Button mnemonicParsing="false" onAction="#onAddClick" text="Добавить" />
+                        <Button mnemonicParsing="false" onAction="#onRemoveClick" text="Удалить" />
+                        <Button mnemonicParsing="false" onAction="#onUpdateClick" text="Изменить" />
+                    </items>
+                </ToolBar>
+            </bottom>
+        </BorderPane>
+    </children>
+</AnchorPane>

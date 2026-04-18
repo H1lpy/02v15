@@ -1,0 +1,21 @@
+<hibernate-configuration xmlns="http://www.hibernate.org/xsd/orm/cfg">
+    <session-factory>
+        <property name="hibernate.connection.url">jdbc:postgresql://localhost:5432/postgres</property>
+        <property name="hibernate.connection.username">postgres</property>
+        <property name="hibernate.connection.password">root</property>
+
+        <property name="hibernate.current_session_context_class">thread</property>
+        <property name="hibernate.connection.driver_class">org.postgresql.Driver</property>
+
+        <mapping class="ru.demo.sessia15.model.MetroLine"/>
+    </session-factory>
+</hibernate-configuration>
+
+<!--        CREATE TABLE metro_lines (-->
+<!--        id SERIAL PRIMARY KEY,-->
+<!--        line_code INT NOT NULL,-->
+<!--        line_name VARCHAR(100) NOT NULL,-->
+<!--        stations_count INT NOT NULL,-->
+<!--        length DECIMAL(10,2) NOT NULL-->
+<!--        );-->
+
